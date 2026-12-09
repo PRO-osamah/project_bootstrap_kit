@@ -1,0 +1,78 @@
+# Universal Multi-Agent Project Bootstrap Kit — Source-Available Dual License
+
+Copyright (c) 2026 Osamah Ahmed Mohammed (أسامة أحمد محمد). All rights reserved.
+
+> **Official Contact for Approvals, Trials & Commercial/Government Licensing:** `osamah.ahmed1423@gmail.com`
+
+---
+
+## 1. Scope of This License
+
+This license governs all original files in this repository ("the Software"), including `.agents/rules/`, `.agents/skills/workspace-governance-bootstrap/`, `.agents/skills/session-transition-manager/`, `.agents/skills/role-prompt-architect/`, all templates, verification scripts, `BOOTSTRAP_PROMPT.md`, and documentation.
+
+**Third-Party Component Exception:**  
+The bundled third-party skill inside `.agents/skills/prompt-master/` (`SKILL.md`, `references/`, and `LICENSE`) is NOT governed by this custom license; it remains separately licensed under its original **MIT License** as preserved in `.agents/skills/prompt-master/LICENSE`.
+
+---
+
+## 2. Free Permitted Use (No Fee Required)
+
+Subject to the conditions in Section 5, you are granted a free, non-exclusive, non-transferable license to download, copy, modify, and use the Software solely if you fall into one of the following two categories:
+
+1. **Independent Individuals & Solo Practitioners:**  
+   Natural persons using the Software for personal projects, learning, research, or independent/solo freelance work where the individual is the sole owner and beneficiary — **including solo projects that generate income for the individual**, provided the Software is NOT used to produce deliverables or work product for a commercial company, agency, or government entity as an employee or team member.
+2. **Registered Non-Profit Organizations:**  
+   Legally registered charitable, humanitarian, civic, or non-profit organizations using the Software strictly for their non-profit mission and internal operations (granted the same free usage rights as independent individuals).
+
+---
+
+## 3. Commercial & Government Use (Paid License Required)
+
+The free license in Section 2 **does NOT permit** use of the Software by or on behalf of:
+- Any **for-profit company, corporation, agency, commercial establishment, or business entity**; OR
+- Any **government, ministry, public authority, or semi-governmental entity**.
+
+To use the Software in any commercial or government context, the organization MUST obtain a **paid Commercial or Government License** by contacting `osamah.ahmed1423@gmail.com`.
+
+---
+
+## 4. Employee Evaluation Rule (14-Day Trial With Prior Written Approval)
+
+An employee of a commercial or government entity:
+- **May** use the Software freely on **personal projects outside their employment** (under Section 2.1).
+- **May NOT** use the Software for any work, project, or deliverable belonging to their commercial or government employer — **even on their own initiative without a manager's request** — unless they first send a written request to `osamah.ahmed1423@gmail.com` and receive **explicit written approval**.
+- Upon written approval, the employee is granted a **14-day evaluation license starting from the date of written approval** solely to evaluate the Software and present it to their organization for purchasing a Commercial/Government License. After 14 days, use for the employer MUST cease immediately unless a paid license is obtained.
+
+---
+
+## 5. General Restrictions (Applies to All Free Users)
+
+Under this free license, you may NOT:
+1. Sell, resell, rent, sublicense, or repackage the Software (or substantially similar derivatives of it) as a standalone paid product, paid template, or commercial SaaS without a separate written agreement from the Copyright Holder.
+2. Remove or obscure copyright notices, this `LICENSE` file, or the third-party `.agents/skills/prompt-master/LICENSE` notice.
+3. Transfer or share a personal approval or individual gift license with other employees or third parties.
+
+---
+
+## 6. Disclaimer of Warranty & Limitation of Liability
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+---
+
+## الملخص العربي الرسمي لشروط الرخصة
+
+جميع الحقوق محفوظة © 2026 **أسامة أحمد محمد** (`osamah.ahmed1423@gmail.com`).
+
+1. **الاستخدام المجاني المسموح بالكامل:**
+   - **الأفراد والمطورون المستقلون:** حرّون بالكامل في الاستخدام والتعديل لمشاريعهم الشخصية وأعمالهم المستقلة، **حتى وإن أدّت تلك المشاريع الشخصية إلى تحقيق دخل مالي لهم**.
+   - **الجهات والجمعيات غير الربحية المسجّلة:** لها الصلاحيات المجانية نفسها الممنوحة للأفراد بالكامل.
+2. **الاستخدام المحظور مجاناً (يتطلب رخصة مدفوعة):**
+   - **الشركات والمؤسسات والوكالات والجهات التجارية** كافة.
+   - **الجهات الحكومية وشبه الحكومية** كافة (تخضع لنفس مسار الجهات التجارية).
+   - **إعادة بيع الحزمة نفسها** أو تقديمها كمنتج مدفوع دون اتفاقية مكتوبة منفصلة.
+3. **حكم الموظفين داخل الشركات والجهات الحكومية:**
+   - استخدام الموظف للحزمة لصالح عمله في جهة تجارية أو حكومية — حتى من تلقاء نفسه ودون طلب مديره — **يُعد استخداماً مؤسسياً ولا يُسمح به مجاناً**.
+   - يُسمح للموظف بفترة **تجربة وتقييم مدتها `14` يوماً تبدأ من تاريخ يوم الموافقة الكتابية** بشرط إرسال طلب موافقة مسبق إلى البريد: `osamah.ahmed1423@gmail.com`.
+4. **استثناء المكون الخارجي (`prompt-master`):**
+   - تبقى ملفات المهارة المدمجة داخل `.agents/skills/prompt-master/` خاضعةً منفصلةً لرخصتها الأصلية **`MIT`** المحفوظة في `.agents/skills/prompt-master/LICENSE`.
