@@ -2,7 +2,7 @@
 
 > **حزمة تأسيس شاملة ومحايدة للمجال لبناء مساحات عمل متعددة الوكلاء بذاكرة كاملة على القرص — صفر فقدان للسياق، صفر حذف للملفات، وجودة مضمونة آلياً.**
 
-[![Version](https://img.shields.io/badge/Version-v2.2%20Golden-indigo)](#)
+[![Version](https://img.shields.io/badge/Version-v2.2-indigo)](#)
 [![Architecture](https://img.shields.io/badge/Memory-Disk--First%20Zero%20Context%20Loss-0d9488)](#)
 [![Archiving](https://img.shields.io/badge/Safety-Non--Destructive%20SHA--256-15803d)](#)
 [![Domain](https://img.shields.io/badge/Domain-100%25%20Agnostic-4f46e5)](#)
